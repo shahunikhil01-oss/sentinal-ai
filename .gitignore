@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+nenv/
+venv/
+
+# OS
+.DS_Store
+
+# Misc
+*.log
